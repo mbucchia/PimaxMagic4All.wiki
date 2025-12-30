@@ -17,6 +17,11 @@ THE INSTRUCTIONS BELOW ARE DIFFERENT DEPENDING ON YOUR EYE TRACKING METHOD - FOL
 
   ![image](https://github.com/user-attachments/assets/54b136ed-4909-406d-922e-5238d07469b8)
 
+- In case of issues, make sure that the `BeyondEyetracking` Add-on is enabled in SteamVR's `Settings` under `Startup / Shutdown` > `Manage Add-ons`:
+
+  ![image](https://github.com/user-attachments/assets/cba0a2e2-2677-4d38-a956-959356cb8d4c)
+
+
 # Third party solution Babble
 
 - Download and install [Baballonia eye tracking](https://github.com/Project-Babble/Baballonia).
