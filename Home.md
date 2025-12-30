@@ -31,7 +31,7 @@ Pimax is a Virtual Reality headset vendor, known for their [Pimax Crystal, Cryst
 
 [1] Support with Oculus Link is not possible as Meta does not expose a low-level public API to retrieve eye tracking data. Please use Virtual Desktop or Steam Link instead.
 
-[2] These headsets do not expose a low-level public API to retrieve eye tracking data.
+[2] These headsets do not expose a low-level public API on the PC side to retrieve eye tracking data.
 
 [3] The developer doesn't have time and/or resources to develop support.
 
