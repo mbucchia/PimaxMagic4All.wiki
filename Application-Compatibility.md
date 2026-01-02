@@ -30,13 +30,12 @@ Here are a few games my beta testers and I have run and that **appear to work** 
 | Assetto Corsa Competizione | |
 | Boneworks | |
 | Contractors VR | |
-| Digital Combat Simulator | DCS Single-threaded<br>If using DCS Multi-threaded, use [Quad-Views-Foveated](https://github.com/mbucchia/Quad-Views-Foveated/wiki) instead |
 | Elite Dangerous | |
 | Fallout 4 VR | |
 | Half-Life: Alyx | Must [disable MSAA](https://www.reddit.com/r/SteamVR/comments/mt2phl/any_way_to_disable_msaa_in_hla/) |
 | In Death | |
 | Into the Radius | |
-| iRacing | OpenVR mode<br>If using OpenXR, use [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/) instead |
+| iRacing | OpenVR mode only<br>Better use their new built-in foveated rendering mode "MVP" anyway! |
 | Kayak VR | |
 | Legendary Tales | |
 | Skyrim VR | |
