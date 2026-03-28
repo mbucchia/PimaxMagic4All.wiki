@@ -15,7 +15,7 @@ Pimax is a Virtual Reality headset vendor, known for their [Pimax Crystal, Cryst
 | Headset | Dynamic Foveated Rendering | Fixed Foveated Rendering |
 | --- | --- | --- |
 | [Bigscreen Beyond 2e](../wiki/Bigscreen-Beyond-2e) | Yes | Yes |
-| [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | Yes | Yes |
+| [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) with [Oasis](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/) | Yes | Yes |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) with Virtual Desktop | Yes | Yes |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) with Steam Link| Yes | Yes |
 | Meta Quest Pro with Oculus Link| No [1] | Yes |
