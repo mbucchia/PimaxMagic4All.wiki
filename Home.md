@@ -22,6 +22,7 @@ Pimax is a Virtual Reality headset vendor, known for their [Pimax Crystal, Cryst
 | Pico 4 Enterprise | No [2] | Yes |
 | [PlayStation VR2](../wiki/PlayStation-VR2) with [PSVR2Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) | Yes | Yes |
 | [Play For Dream MR](../wiki/Play-For-Dream-MR) with Virtual Desktop | Yes | Yes |
+| [Play For Dream MR](../wiki/Play-For-Dream-MR) with Steam Link | Yes | Yes |
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) with Virtual Desktop | Yes | Yes |
 | Somnium VR1 | No [2] | Yes |
 | Valve Steam Frame with SteamLink | Likely Yes | Yes |
