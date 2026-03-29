@@ -9,14 +9,6 @@ THE INSTRUCTIONS BELOW ARE DIFFERENT DEPENDING ON YOUR EYE TRACKING METHOD - FOL
 
 - Follow the [Bigscreen eye tracking setup guide](https://store.bigscreenvr.com/blogs/beyond/dynamic-foveated-rendering-early-access-setup-guide). You can ignore the steps referring to "Quad views", since we're not using that here.
 
-  - Enable `VRChat OSC`:
-
-  ![image](https://github.com/user-attachments/assets/807b0b6d-2972-45b5-9bbb-fc0b69dad3aa)
-
-  - Under `advanced settings`, uncheck `Smoothing Enabled` and update the `OSC Send Port` to `9020`:
-
-  ![image](https://github.com/user-attachments/assets/54b136ed-4909-406d-922e-5238d07469b8)
-
 - In case of issues, make sure that the `BeyondEyetracking` Add-on is enabled in SteamVR's `Settings` under `Startup / Shutdown` > `Manage Add-ons`:
 
   ![image](https://github.com/user-attachments/assets/cba0a2e2-2677-4d38-a956-959356cb8d4c)
