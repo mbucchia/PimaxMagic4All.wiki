@@ -25,7 +25,7 @@ Pimax is a Virtual Reality headset vendor, known for their [Pimax Crystal, Cryst
 | [Play For Dream MR](../wiki/Play-For-Dream-MR) with Steam Link | Yes | Yes |
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) with Virtual Desktop | Yes | Yes |
 | [Somnium VR1](../wiki/Somnium-VR1) | Yes | Yes |
-| Valve Steam Frame with SteamLink | Likely Yes | Yes |
+| [Valve Steam Frame](../wiki/Valve-Steam-Frame) with SteamLink | Yes | Yes |
 | [Varjo Aero / VR-3 / XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Yes |
 | Vive Pro Eye | No [3] | Yes |
 | _Everything else_ | No | Yes [4] |
@@ -75,6 +75,7 @@ See more details on the [Application Compatibility page](../wiki/Application-Com
 - [PlayStation VR2](../wiki/PlayStation-VR2)
 - [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
 - [Somnium VR1](../wiki/Somnium-VR1)
+- [Valve Steam Frame](../wiki/Valve-Steam-Frame)
 - [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 
 # Running
