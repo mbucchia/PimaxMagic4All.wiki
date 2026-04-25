@@ -16,3 +16,10 @@ Follow the instructions above, then perform this additional step:
 
   ![image](https://github.com/user-attachments/assets/71403ee5-e37f-457a-974d-a768becd7daf)
 
+# With Steam Link
+
+Follow the instructions above, then perform this additional step:
+
+- Open SteamVR Settings, then head to 'Steam Link' and toggle on 'Share eye tracking data to other apps on this PC'.
+
+  ![image](https://github.com/user-attachments/assets/b2257573-1ae3-44f1-a35b-9a16add525bf)
