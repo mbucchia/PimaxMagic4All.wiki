@@ -1,6 +1,6 @@
 **In addition to [downloading and installing PimaxMagic4All ](../wiki/#installing) program on your PC, you must complete all of the steps below in order to use eye tracking with your Play For Dream MR!**
 
-Works with both SteamLink and Virtual Desktop.
+Works with both Steam Link and Virtual Desktop.
 
 # On the Play For Dream MR
 
@@ -19,4 +19,12 @@ Follow the instructions above, then perform this additional step:
 - Open the _Virtual Desktop_ app and navigate to the 'Streaming' settings. Enable 'Forward tracking data'.
 
   ![image](https://github.com/user-attachments/assets/71403ee5-e37f-457a-974d-a768becd7daf)
+
+# With Steam Link
+
+Follow the instructions above, then perform this additional step:
+
+- Open SteamVR Settings, then head to 'Steam Link' and toggle on 'Share eye tracking data to other apps on this PC'.
+
+  ![image](https://github.com/user-attachments/assets/3d4ee9b8-3a42-4ad1-bf68-27ae1b784f09)
 
