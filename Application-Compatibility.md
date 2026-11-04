@@ -32,7 +32,6 @@ Here are a few games my beta testers and I have run and that **appear to work** 
 | Contractors VR | |
 | Elite Dangerous | |
 | Fallout 4 VR | |
-| Half-Life: Alyx | Must [disable MSAA](https://www.reddit.com/r/SteamVR/comments/mt2phl/any_way_to_disable_msaa_in_hla/) |
 | In Death | |
 | Into the Radius | |
 | iRacing | OpenVR mode only<br>Better use their new built-in foveated rendering mode "MVP" anyway! |
