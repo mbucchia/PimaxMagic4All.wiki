@@ -1,8 +1,8 @@
 # What does it do?
 
-This utility lets you use the Pimax Foveated Rendering feature with headsets other than Pimax, such as the Valve Steam Frame, Meta Quest Pro, PlayStation VR2, Play For Dream MR, Samsung Galaxy XR, Bigscreen Beyond 2e, Varjo Aero and HP Reverb G2 Omnicept.
+This utility lets you use Foveated Rendering in many Direct3D 11 games with your Nvidia GPU on any VR headset. It can leverage eye tracking on headsets such as the Valve Steam Frame, Meta Quest Pro, PlayStation VR2, Play For Dream MR, Samsung Galaxy XR, Bigscreen Beyond 2e, Varjo Aero and HP Reverb G2 Omnicept.
 
-It re-implements a few parts of the Pimax PVR API (publicly available [from Pimax's website](https://developer.pimax.com/document/sdk/native/native-pc-xr-sdk.html)) to allow the Pimax Foveated Rendering code to run without the rest of the Pimax software. It uses the `MagicAttach` tool available from the Pimax Play software to initiate Foveated Rendering into the currently running SteamVR OpenVR application.
+It leverages internally a tool called "LibMagic" which was developed by Pimax (if you have a Pimax headset - you do not need this tool, it's already in Pimax Play!!).
 
 Pimax is a Virtual Reality headset vendor, known for their [Pimax Crystal, Crystal Super and Dream Air](https://pimax.com) high-end headsets with support for eye tracking and therefore Dynamic Foveated Rendering (DFR) through their software suite.
 
@@ -10,7 +10,8 @@ Pimax is a Virtual Reality headset vendor, known for their [Pimax Crystal, Cryst
 
 ## Headset Compatibility
 
-**!!! IF YOU USE A PIMAX HEADSET YOU DO NOT NEED THIS UTILITY !!!**
+> [!NOTE]
+> **!!! IF YOU USE A PIMAX HEADSET YOU DO NOT NEED THIS UTILITY !!!**
 
 | Headset | Foveated Rendering |
 | --- | --- |
