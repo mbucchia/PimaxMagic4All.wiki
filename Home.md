@@ -1,6 +1,6 @@
 # What does it do?
 
-This utility lets you use the Pimax Foveated Rendering feature with headsets other than Pimax, such as the Meta Quest Pro, PlayStation VR2, Play For Dream MR, Samsung Galaxy XR, Bigscreen Beyond2e, Varjo Aero and HP Reverb G2 Omnicept.
+This utility lets you use the Pimax Foveated Rendering feature with headsets other than Pimax, such as the Valve Steam Frame, Meta Quest Pro, PlayStation VR2, Play For Dream MR, Samsung Galaxy XR, Bigscreen Beyond 2e, Varjo Aero and HP Reverb G2 Omnicept.
 
 It re-implements a few parts of the Pimax PVR API (publicly available [from Pimax's website](https://developer.pimax.com/document/sdk/native/native-pc-xr-sdk.html)) to allow the Pimax Foveated Rendering code to run without the rest of the Pimax software. It uses the `MagicAttach` tool available from the Pimax Play software to initiate Foveated Rendering into the currently running SteamVR OpenVR application.
 
@@ -12,32 +12,38 @@ Pimax is a Virtual Reality headset vendor, known for their [Pimax Crystal, Cryst
 
 **!!! IF YOU USE A PIMAX HEADSET YOU DO NOT NEED THIS UTILITY !!!**
 
-| Headset | Dynamic Foveated Rendering | Fixed Foveated Rendering |
-| --- | --- | --- |
-| [Bigscreen Beyond 2e](../wiki/Bigscreen-Beyond-2e) | Yes | Yes |
-| [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) with [Oasis](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/) | Yes | Yes |
-| [Meta Quest Pro](../wiki/Meta-Quest-Pro) with Virtual Desktop | Yes | Yes |
-| [Meta Quest Pro](../wiki/Meta-Quest-Pro) with Steam Link| Yes | Yes |
-| Meta Quest Pro with Oculus Link| No [1] | Yes |
-| Pico 4 Enterprise | No [2] | Yes |
-| [PlayStation VR2](../wiki/PlayStation-VR2) with [PSVR2Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) | Yes | Yes |
-| [Play For Dream MR](../wiki/Play-For-Dream-MR) with Virtual Desktop | Yes | Yes |
-| [Play For Dream MR](../wiki/Play-For-Dream-MR) with Steam Link | Yes | Yes |
-| [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) with Virtual Desktop | Yes | Yes |
-| [Somnium VR1](../wiki/Somnium-VR1) | Yes | Yes |
-| [Valve Steam Frame](../wiki/Valve-Steam-Frame) with SteamLink | Yes | Yes |
-| [Varjo Aero / VR-3 / XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Yes |
-| Vive Pro Eye | No [3] | Yes |
-| Custom solutions with OSC | Yes | Yes |
-| _Everything else_ | No | Yes [4] |
+| Headset | Foveated Rendering |
+| --- | --- |
+| [[Apple Vision Pro]] with [KRVR](https://krvr.app/) | Eye Tracked |
+| [[Bigscreen Beyond 2e]] | Eye Tracked |
+| [[HP Reverb G2 Omnicept Edition]] with [Oasis](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/) | Eye Tracked |
+| [HTC Vive Focus Vision](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite) with SteamLink | Eye Tracked |
+| [HTC Vive Focus Vision](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite) with Virtual Desktop | Eye Tracked |
+| HTC Vive Pro Eye | Fixed |
+| [HTC Vive XR Elite](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite) with SteamLink | Eye Tracked |
+| [HTC Vive XR Elite](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite) with Virtual Desktop | Eye Tracked |
+| [[Meta Quest Pro]] with Steam Link| Eye Tracked |
+| [[Meta Quest Pro]] with Virtual Desktop | Eye Tracked |
+| Meta Quest Pro with Oculus Link| Fixed [1] |
+| [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro) with SteamLink | Eye Tracked |
+| [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro) with Virtual Desktop | Eye Tracked |
+| Pico 4 Enterprise/Pro with PICO Connect | Fixed [1] |
+| [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro) with SteamLink | Eye Tracked |
+| [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro) with Virtual Desktop | Eye Tracked |
+| Pico Space Pro with PICO Connect | Fixed [1] |
+| [[PlayStation VR2]] with [PSVR2Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) | Eye Tracked |
+| [[Play For Dream MR]] with Steam Link | Eye Tracked |
+| [[Play For Dream MR]] with Virtual Desktop | Eye Tracked |
+| [[Samsung Galaxy XR]] with Steam Link| Eye Tracked |
+| [[Samsung Galaxy XR]] with Virtual Desktop | Eye Tracked |
+| [[Somnium VR1]] | Eye Tracked |
+| [[Valve Steam Frame]] with Steam Link | Eye Tracked |
+| [[Valve Steam Frame]] with Virtual Desktop| Eye Tracked |
+| [Varjo Aero / VR-3 / XR-3 / XR-4](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903-XR%E2%80%904) | Eye Tracked |
+| [Custom solutions with OSC: Baballonia, EyeTrackVR](../wiki/VRChat-OSC-Providers-(Baballonia,-EyeTrackVR)) | Eye Tracked |
+| _Everything else_ | Fixed |
 
-[1] Support with Oculus Link is not possible as Meta does not expose a low-level public API to retrieve eye tracking data. Please use Virtual Desktop or Steam Link instead.
-
-[2] These headsets do not expose a low-level public API on the PC side to retrieve eye tracking data.
-
-[3] The developer doesn't have time and/or resources to develop support.
-
-[4] Compatibility in Fixed Foveated Rendering mode on all headsets is only indicative. I do not own every single headset in existence to try it out!
+[1] These headsets do not expose a low-level public API on the PC side to retrieve eye tracking data. Please use Virtual Desktop or Steam Link instead.
 
 ## GPU Compatibility
 
@@ -47,17 +53,19 @@ Pimax Foveated Rendering uses Variable Rate Shading (VRS) with Direct3D 11, ther
 | --- | --- |
 | Nvidia RTX 2000 series & above | Yes |
 | Nvidia GTX 1600 series | Yes |
-| _Everything else_ | No |
+| Nvidia GTX 1080 & lower | No |
+| AMD (any card) | No |
+| Intel (any card) | No |
 
-Older Nvidia GPU architectures (such as Nvidia GTX 1000 series) **do not work**. AMD GPUs (including RX 7900 XTX) **do not work**. Intel ARC GPUs **do not work**.
+Older Nvidia GPU architectures (such as Nvidia GTX 1000 series) **do not work**. They lack of hardware to support VRS.
 
-**These limitations are imposed by the graphics card vendors: only Nvidia had made the effort to support VRS with Direct3D 11, while AMD and Intel have elected to not support it**.
+AMD GPUs (including RX 7900 XTX) **do not work**. Intel ARC GPUs **do not work**. AMD and Intel have elected to not support VRS with Direct3D 11.
 
 ## Application Compatibility
 
 Pimax Foveated Rendering does not work in all applications.
 
-See more details on the [Application Compatibility page](../wiki/Application-Compatibility).
+See more details on the [[Application Compatibility]] page.
 
 # Installing
 
@@ -69,15 +77,20 @@ See more details on the [Application Compatibility page](../wiki/Application-Com
 
 3) Follow the additional steps **specific to your headset** in order to enable eye tracking (when applicable):
 
-- [Bigscreen Beyond 2e](../wiki/Bigscreen-Beyond-2e)
-- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
-- [Meta Quest Pro](../wiki/Meta-Quest-Pro)
-- [Play For Dream MR](../wiki/Play-For-Dream-MR)
-- [PlayStation VR2](../wiki/PlayStation-VR2)
-- [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
-- [Somnium VR1](../wiki/Somnium-VR1)
-- [Valve Steam Frame](../wiki/Valve-Steam-Frame)
-- [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
+- [[Apple Vision Pro]]
+- [[Bigscreen Beyond 2e]]
+- [[HP Reverb G2 Omnicept Edition]]
+- [HTC Vive Focus Vision](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite)
+- [HTC Vive XR Elite Vision](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite)
+- [[Meta Quest Pro]]
+- [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro)
+- [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro)
+- [[Play For Dream MR]]
+- [[PlayStation VR2]]
+- [[Samsung Galaxy XR]]
+- [[Somnium VR1]]
+- [[Valve Steam Frame]]
+- [Varjo Aero/Varjo VR-3/XR-3/XR-4](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903-XR%E2%80%904)
 - [Custom solutions with OSC: Baballonia, EyeTrackVR](../wiki/VRChat-OSC-Providers-(Baballonia,-EyeTrackVR))
 
 # Running
