@@ -25,11 +25,11 @@ Pimax is a Virtual Reality headset vendor, known for their [Pimax Crystal, Cryst
 | [[Meta Quest Pro]] with Steam Link| Eye Tracked |
 | [[Meta Quest Pro]] with Virtual Desktop | Eye Tracked |
 | Meta Quest Pro with Oculus Link| Fixed [1] |
-| [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro) with SteamLink | Eye Tracked |
-| [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro) with Virtual Desktop | Eye Tracked |
+| [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico-Space-Pro) with SteamLink | Eye Tracked |
+| [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico-Space-Pro) with Virtual Desktop | Eye Tracked |
 | Pico 4 Enterprise/Pro with PICO Connect | Fixed [1] |
-| [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro) with SteamLink | Eye Tracked |
-| [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro) with Virtual Desktop | Eye Tracked |
+| [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico-Space-Pro) with SteamLink | Eye Tracked |
+| [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico-Space-Pro) with Virtual Desktop | Eye Tracked |
 | Pico Space Pro with PICO Connect | Fixed [1] |
 | [[PlayStation VR2]] with [PSVR2Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) | Eye Tracked |
 | [[Play For Dream MR]] with Steam Link | Eye Tracked |
@@ -83,8 +83,8 @@ See more details on the [[Application Compatibility]] page.
 - [HTC Vive Focus Vision](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite)
 - [HTC Vive XR Elite Vision](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite)
 - [[Meta Quest Pro]]
-- [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro)
-- [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro)
+- [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico-Space-Pro)
+- [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico-Space-Pro)
 - [[Play For Dream MR]]
 - [[PlayStation VR2]]
 - [[Samsung Galaxy XR]]
